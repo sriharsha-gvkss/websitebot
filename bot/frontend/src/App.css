@@ -1,0 +1,17 @@
+.App {
+  /* Minimal styling - just the chat widget will be visible */
+  min-height: 100vh;
+  background: transparent;
+  position: relative;
+}
+
+/* Ensure no conflicting positioning */
+* {
+  box-sizing: border-box;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
